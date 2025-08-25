@@ -1,0 +1,46 @@
+.widthcontanier {
+    width: 1400px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 40px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.line {
+    width: 96%;
+    height: 5px;
+    background-color: rgb(255, 255, 9);
+}
+
+.peregraph div {
+    color: white;
+    margin: 30px;
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.about-main-dark {
+    background-color: #313030;
+    min-height: 1000vh;
+    color: black;
+}
+
+.about-main-white {
+    background-color: rgb(245, 236, 236);
+    color: black;
+    /* min-height: 1000vh; */
+}
+
+.bodyy-dark {
+    background-color: #504d4d;
+    color: black;
+}
+
+.bodyy-light {
+    background-color: white;
+    color: black;
+}

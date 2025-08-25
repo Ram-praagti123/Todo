@@ -1,0 +1,52 @@
+.widthscontanier {
+    width: 1500px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 40px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.line {
+    width: 96%;
+    margin: 20px auto;
+    height: 5px;
+    background-color: rgb(255, 255, 9);
+}
+
+.pending {
+    /* color: white; */
+    background-color: rgb(39, 38, 38);
+    padding: 10px;
+    display: flex;
+    margin: 15px;
+    justify-content: space-between;
+    border-radius: 15px;
+}
+
+.pending p {
+    font-size: 30px;
+    padding: 10px;
+}
+
+.pending-btn {
+    color: white;
+    border: none;
+    font-size: 25px;
+    align-self: center;
+    padding: 15px;
+    border-radius: 15px;
+    background-color: crimson;
+}
+
+.completed-btn {
+    color: white;
+    border: none;
+    font-size: 25px;
+    padding: 15px;
+    border-radius: 15px;
+    background-color: rgb(243, 243, 38);
+}

@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+  color: white;
+  padding: 10px 20px;
+}
+
+.nav-links {
+  position: absolute;
+  left: 40%;
+}
+
+.nav-links ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  font-size: 25px;
+}
+
+.navbar ul NavLink {
+  font-size: larger;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.nav-item.active {
+  border-bottom: 2px solid yellow;
+  border-bottom-width: 5px;
+}
+.nav-item {
+  position: relative;
+  cursor: pointer;
+  padding-bottom: 7px;
+  text-decoration: none;
+  color: white;
+}
+
+.nav-item:not(.active)::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0%;
+  background-color: yellow;
+  transition: width 0.3s ease;
+}
+
+.nav-item:not(.active):hover::after {
+  width: 100%;
+}
+
+.lo-btn {
+  padding: 8px 20px;
+  border: 4px solid crimson;
+  background: crimson;
+  color: white;
+  border-radius: 8px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.lo-btn:hover {
+  background-color: black;
+  color: crimson;
+}
+
+.logout-icon {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
